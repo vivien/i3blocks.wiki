@@ -4,7 +4,17 @@ If the block is useful and generic enough, we can integrate it in the default st
 
 If you have a significant status line, feel free to add your own page with your scripts, config file and/or git repository! A screenshot will be really appreciated as well!
 
-## Blocks
+## Tricks
+
+### Custom separator
+
+You can add a static block with the character of your choice to fake a custom separator.
+It the example below, we use the "\xe3\x80\x89" UTF-8 char:
+
+![](http://i.imgur.com/6MqADK7.png)
+
+The conf is a slightly modified default config:
+https://gist.github.com/vivien/9340347
 
 ### Volume
 
