@@ -8,7 +8,7 @@ If you have a significant status line, feel free to add your own page with your 
 
 ### Custom separator
 
-You can add a static block with the character of your choice to fake a custom separator.
+You can add a static block with the character of your choice to fake a separator.
 It the example below, we use the "\xe3\x80\x89" UTF-8 char:
 
 ![](http://i.imgur.com/6MqADK7.png)
