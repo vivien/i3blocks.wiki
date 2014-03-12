@@ -24,6 +24,22 @@ https://gist.github.com/vivien/9340347
 
 See the script called by dunst and i3blocks here: https://gist.github.com/vivien/9516784
 
+Put this rule at the end of your ~/.config/dunst/dunstrc:
+
+````
+[i3blocks]
+    summary = "*"
+    script = FULL_PATH_OF_THE_SCRIPT
+````
+
+Add this block in your ~/.i3blocks.conf:
+
+````
+[dunst]
+command=THE_SCRIPT
+signal=12
+````
+
 ### Volume
 
 #### Config
