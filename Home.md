@@ -22,7 +22,7 @@ https://gist.github.com/vivien/9340347
 
 ![](http://i.imgur.com/W4P7iL5.png)
 
-See the script called by dunst and i3blocks here: https://gist.github.com/vivien/9516784
+The script called by dunst and i3blocks is there: https://gist.github.com/vivien/9516784
 
 Put this rule at the end of your ~/.config/dunst/dunstrc:
 
