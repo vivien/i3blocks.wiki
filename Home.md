@@ -16,6 +16,14 @@ It the example below, we use the "\xe3\x80\x89" UTF-8 char:
 The conf is a slightly modified default config:
 https://gist.github.com/vivien/9340347
 
+### Notification
+
+[dunst](https://github.com/knopwob/dunst) is a notification daemon which allows to call a script for a given (or all) notification. Thus, it is easy to integration dunst with i3blocks:
+
+![](http://imgur.com/W4P7iL5)
+
+See the script called by dunst and i3blocks here: https://gist.github.com/vivien/9516784
+
 ### Volume
 
 #### Config
