@@ -42,6 +42,22 @@ command=THE_SCRIPT
 signal=12
 ````
 
+# Weather (Canada)
+
+Weather, updated every 30 minutes:
+
+![](http://i.imgur.com/oSwAI0O.png)
+
+```` ini
+[weather]
+interval=1800
+command=GIST_BELOW
+````
+
+Script: https://gist.github.com/vivien/9535576
+
+*By @jbonjean*
+
 # Volume
 
 ~/.i3blocks.conf:
