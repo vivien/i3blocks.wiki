@@ -77,6 +77,8 @@ command=curl https://gist.githubusercontent.com/vivien/9529717/raw/ba2e40caae8ab
 interval=5
 ````
 
+![](http://i.imgur.com/i1KFyeC.gif)
+
 Note: you certainly prefer to download the script instead of curling it: https://gist.github.com/vivien/9529717
 
 *An idea from CandyAngel (#i3 @ irc.twice-irc)*
