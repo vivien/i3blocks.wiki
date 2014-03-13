@@ -1,0 +1,85 @@
+This wiki is there to share some blocks idea between users.
+
+If the block is useful and generic enough, we can integrate it in the default status line (the one installed by default with i3blocks).
+
+If you have a significant status line, feel free to add your own page with your scripts, config file and/or git repository! A screenshot will be really appreciated as well!
+
+# People's status line
+
+  * [foobar]()
+
+# Custom separator
+
+You can add a static block with the character of your choice to fake a separator.
+It the example below, we use the "\xe3\x80\x89" UTF-8 char:
+
+![](http://i.imgur.com/6MqADK7.png)
+
+The conf is a slightly modified default config:
+https://gist.github.com/vivien/9340347
+
+# Notification
+
+[dunst](https://github.com/knopwob/dunst) is a notification daemon which allows to call a script for a given (or all) notification. Thus, it is easy to integration dunst with i3blocks:
+
+![](http://i.imgur.com/W4P7iL5.png)
+
+The script called by dunst and i3blocks is there: https://gist.github.com/vivien/9516784
+
+Put this rule at the end of your ~/.config/dunst/dunstrc:
+
+```` ini
+[i3blocks]
+    summary = "*"
+    script = FULL_PATH_OF_THE_SCRIPT
+````
+
+Add this block in your ~/.i3blocks.conf:
+
+```` ini
+[dunst]
+command=THE_SCRIPT
+signal=12
+````
+
+# Volume
+
+~/.i3blocks.conf:
+
+```` ini
+[volume]
+command=/usr/libexec/i3blocks/volume
+signal=10
+````
+
+Script: https://raw.github.com/vivien/i3blocks/master/scripts/volume
+
+Note: We should increase the volume if BLOCK_BUTTON=1 and decrease it if BLOCK_BUTTON=3.
+
+Bindings:
+
+This volume block is great to use with the following i3 bindings:
+
+    bindsym XF86AudioLowerVolume exec amixer -q set Master 2dB- unmute && killall -USR1 i3blocks
+    bindsym XF86AudioMute        exec amixer -q set Master toggle && killall -USR1 i3blocks
+    bindsym XF86AudioRaiseVolume exec amixer -q set Master 2dB+ unmute && killall -USR1 i3blocks
+
+c.f. https://faq.i3wm.org/question/125/how-to-change-the-systems-volume/
+
+# Toggles timezones
+
+![](http://i.imgur.com/i1KFyeC.gif)
+
+The following block displays the date and time every 5 seconds.
+If you click on the block, it will toggle the timezone for 5 seconds then comes back to the first one.
+
+```` ini
+[timezone]
+command=curl https://gist.githubusercontent.com/vivien/9529717/raw/ba2e40caae8abc5fb903ffb9aeade7918513e570/timezone.rb | ruby
+interval=5
+````
+
+Note: you certainly prefer to download the script instead of curling it, and define your timezones:
+https://gist.github.com/vivien/9529717
+
+*An idea from CandyAngel (#i3 @ irc.twice-irc)*
