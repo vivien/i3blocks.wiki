@@ -66,4 +66,8 @@ This volume block is great to use with the following i3 bindings:
 
 c.f. https://faq.i3wm.org/question/125/how-to-change-the-systems-volume/
 
+### Toggles timezones
+
+This script displays the datetime and toggles the timezone on click: https://gist.github.com/vivien/9529717
+
 ## People's status line
