@@ -73,10 +73,10 @@ If you click on the block, it will toggle the timezone for 5 seconds then comes 
 
 ```` ini
 [timezone]
-command=curl https://gist.github.com/vivien/9529717 | ruby
+command=curl https://gist.githubusercontent.com/vivien/9529717/raw/ba2e40caae8abc5fb903ffb9aeade7918513e570/timezone.rb | ruby
 interval=5
 ````
 
-The script is here: https://gist.github.com/vivien/9529717
+Note: you certainly prefer to download the script instead of curling it: https://gist.github.com/vivien/9529717
 
 ## People's status line
