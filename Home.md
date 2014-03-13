@@ -79,6 +79,6 @@ interval=5
 
 Note: you certainly prefer to download the script instead of curling it: https://gist.github.com/vivien/9529717
 
-*A idea from CandyAngel (#i3 @ irc.twice-irc)*
+*An idea from CandyAngel (#i3 @ irc.twice-irc)*
 
 ## People's status line
