@@ -4,9 +4,11 @@ If the block is useful and generic enough, we can integrate it in the default st
 
 If you have a significant status line, feel free to add your own page with your scripts, config file and/or git repository! A screenshot will be really appreciated as well!
 
-## Tricks
+# People's status line
 
-### Custom separator
+  * [foobar]()
+
+# Custom separator
 
 You can add a static block with the character of your choice to fake a separator.
 It the example below, we use the "\xe3\x80\x89" UTF-8 char:
@@ -16,7 +18,7 @@ It the example below, we use the "\xe3\x80\x89" UTF-8 char:
 The conf is a slightly modified default config:
 https://gist.github.com/vivien/9340347
 
-### Notification
+# Notification
 
 [dunst](https://github.com/knopwob/dunst) is a notification daemon which allows to call a script for a given (or all) notification. Thus, it is easy to integration dunst with i3blocks:
 
@@ -40,9 +42,9 @@ command=THE_SCRIPT
 signal=12
 ````
 
-### Volume
+# Volume
 
-#### Config
+~/.i3blocks.conf:
 
 ```` ini
 [volume]
@@ -50,13 +52,11 @@ command=/usr/libexec/i3blocks/volume
 signal=10
 ````
 
-#### Script
-
-https://raw.github.com/vivien/i3blocks/master/scripts/volume
+Script: https://raw.github.com/vivien/i3blocks/master/scripts/volume
 
 Note: We should increase the volume if BLOCK_BUTTON=1 and decrease it if BLOCK_BUTTON=3.
 
-#### Bindings
+Bindings:
 
 This volume block is great to use with the following i3 bindings:
 
@@ -66,7 +66,7 @@ This volume block is great to use with the following i3 bindings:
 
 c.f. https://faq.i3wm.org/question/125/how-to-change-the-systems-volume/
 
-### Toggles timezones
+# Toggles timezones
 
 ![](http://i.imgur.com/i1KFyeC.gif)
 
@@ -83,5 +83,3 @@ Note: you certainly prefer to download the script instead of curling it, and def
 https://gist.github.com/vivien/9529717
 
 *An idea from CandyAngel (#i3 @ irc.twice-irc)*
-
-## People's status line
