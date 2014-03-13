@@ -68,7 +68,7 @@ c.f. https://faq.i3wm.org/question/125/how-to-change-the-systems-volume/
 
 ### Toggles timezones
 
-The following block display the time every 5 seconds.
+The following block displays the date and time every 5 seconds.
 If you click on the block, it will toggle the timezone for 5 seconds then comes back to the first one.
 
 ```` ini
