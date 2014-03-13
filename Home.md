@@ -26,7 +26,7 @@ The script called by dunst and i3blocks is there: https://gist.github.com/vivien
 
 Put this rule at the end of your ~/.config/dunst/dunstrc:
 
-````
+```` ini
 [i3blocks]
     summary = "*"
     script = FULL_PATH_OF_THE_SCRIPT
@@ -68,6 +68,15 @@ c.f. https://faq.i3wm.org/question/125/how-to-change-the-systems-volume/
 
 ### Toggles timezones
 
-This script displays the datetime and toggles the timezone on click: https://gist.github.com/vivien/9529717
+The following block display the time every 5 seconds.
+If you click on the block, it will toggle the timezone for 5 seconds then comes back to the first one.
+
+```` ini
+[timezone]
+command=curl https://gist.github.com/vivien/9529717 | ruby
+interval=5
+````
+
+The script is here: https://gist.github.com/vivien/9529717
 
 ## People's status line
