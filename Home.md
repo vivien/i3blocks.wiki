@@ -56,7 +56,7 @@ command=GIST_BELOW
 
 Script: https://gist.github.com/vivien/9535576
 
-*By @jbonjean*
+*By [@jbonjean](https://github.com/jbonjean)*
 
 # Volume
 
