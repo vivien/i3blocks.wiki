@@ -68,6 +68,8 @@ c.f. https://faq.i3wm.org/question/125/how-to-change-the-systems-volume/
 
 ### Toggles timezones
 
+![](http://i.imgur.com/i1KFyeC.gif)
+
 The following block displays the date and time every 5 seconds.
 If you click on the block, it will toggle the timezone for 5 seconds then comes back to the first one.
 
@@ -76,8 +78,6 @@ If you click on the block, it will toggle the timezone for 5 seconds then comes 
 command=curl https://gist.githubusercontent.com/vivien/9529717/raw/ba2e40caae8abc5fb903ffb9aeade7918513e570/timezone.rb | ruby
 interval=5
 ````
-
-![](http://i.imgur.com/i1KFyeC.gif)
 
 Note: you certainly prefer to download the script instead of curling it: https://gist.github.com/vivien/9529717
 
