@@ -34,7 +34,7 @@ Put this rule at the end of your ~/.config/dunst/dunstrc:
 
 Add this block in your ~/.i3blocks.conf:
 
-````
+```` ini
 [dunst]
 command=THE_SCRIPT
 signal=12
