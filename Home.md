@@ -107,7 +107,7 @@ https://gist.github.com/vivien/9529717
 Note: I use [jshon](http://kmkeen.com/jshon/) here for easier JSON parsing.
 
 ```` ini
-[reddit]
+[reddit label]
 full_text=reddit:
 separator=false
 
