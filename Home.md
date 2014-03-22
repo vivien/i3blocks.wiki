@@ -99,3 +99,33 @@ Note: you certainly prefer to download the script instead of curling it, and def
 https://gist.github.com/vivien/9529717
 
 *An idea from CandyAngel (#i3 @ irc.twice-irc)*
+
+# reddit
+
+![](http://i.imgur.com/YHuSUzF.png)
+
+Note: I use [jshon](http://kmkeen.com/jshon/) here for easier JSON parsing.
+
+```` ini
+[reddit]
+full_text=reddit:
+separator=false
+
+[reddit comment]
+command=echo "$(curl http://www.reddit.com/user/move_goat/about.json -s | jshon -e data -e comment_karma) (comment)"
+color=#00FF00
+interval=60
+separator=false
+
+[reddit link]
+command=echo "$(curl http://www.reddit.com/user/move_goat/about.json -s | jshon -e data -e link_karma) (link)"
+color=#F6FF00
+interval=60
+separator_block_width=15
+
+[time]
+command=date '+%D %T'
+interval=5
+````
+
+*An [idea](http://www.reddit.com/r/i3wm/comments/20nuui/i3bar_showing_current_reddit_karma/) from [move_goat](http://www.reddit.com/user/move_goat)*
