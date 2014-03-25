@@ -129,3 +129,15 @@ interval=5
 ````
 
 *An [idea](http://www.reddit.com/r/i3wm/comments/20nuui/i3bar_showing_current_reddit_karma/) from [move_goat](http://www.reddit.com/user/move_goat)*
+
+# Temperature
+
+Display a sensor temperature:
+
+![](http://i.imgur.com/3LfcsUu.png)
+
+```` ini
+[temp]
+command=echo "CPU $(sensors coretemp-isa-0000 | awk '/Physical/ { print $4 }')"
+interval=10
+````
