@@ -8,6 +8,17 @@ If you have a significant status line, feel free to add your own page with your 
 
   * [foobar]()
 
+# Focused window
+
+![](http://i.imgur.com/1d4Zkhp.png)
+
+```` ini
+[focused window]
+command=xprop -id $(xdotool getactivewindow) | grep 'WM_NAME(STRING)' | cut -d'"' -f2
+interval=3
+color=#A6D1FA
+````
+
 # Custom separator
 
 You can add a static block with the character of your choice to fake a separator.
