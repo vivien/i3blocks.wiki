@@ -154,12 +154,14 @@ interval=10
 ````
 
 #MPD/ncmpcpp
+
+Now Playing for MPD/ncmpcpp
  
  ```` ini
 
    [MPD]
    command=ncmpcpp --now-playing "%D"/"%f"
    color=#00FF00
-   interval=60
+   interval=20
 
 ````
