@@ -155,7 +155,7 @@ interval=10
 
 #MPD/ncmpcpp
 
-Now Playing for MPD/ncmpcpp
+Now Playing for MPD/mpc
  
  ```` ini
 
