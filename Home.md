@@ -152,3 +152,14 @@ Display a sensor temperature:
 command=echo "CPU $(sensors coretemp-isa-0000 | awk '/Physical/ { print $4 }')"
 interval=10
 ````
+
+#MPD/ncmpcpp
+ 
+ ```` ini
+
+   [MPD]
+   command=ncmpcpp --now-playing "%D"/"%f"
+   color=#00FF00
+   interval=60
+
+````
