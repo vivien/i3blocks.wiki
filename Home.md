@@ -169,3 +169,21 @@ color=#00FF00
 interval=20
 
 ````
+
+#External IP
+
+Display External IP 
+
+```` ini
+
+[Ext:IP label]
+full_text=Ext-IP:
+separator=false
+
+[External IP]
+command=curl ifconfig.me/host
+color=#00FF00
+interval=6000
+separator=false
+
+````
