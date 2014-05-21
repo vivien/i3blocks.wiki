@@ -159,9 +159,13 @@ Now Playing for MPD/ncmpcpp
  
  ```` ini
 
-   [MPD]
-   command=ncmpcpp --now-playing "%D"/"%f"
-   color=#00FF00
-   interval=20
+[MPD label]
+full_text=MPD:
+separator=false
+
+[MPD]
+command=mpc current
+color=#00FF00
+interval=20
 
 ````
