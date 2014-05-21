@@ -153,7 +153,7 @@ command=echo "CPU $(sensors coretemp-isa-0000 | awk '/Physical/ { print $4 }')"
 interval=10
 ````
 
-#MPD/ncmpcpp
+#MPD/mpc
 
 Now Playing for MPD/mpc
  
