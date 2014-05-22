@@ -224,14 +224,19 @@ Check hourly, List No. of Pacman Updates
 ```` ini
 
 [pacman label]
-full_text=Pacman Upd:
+full_text=Pacman ᗧ ....ᗣ
 color=#CCFF99
 separator=false
 
 [pacman]
-command=pacman -Qu | wc -l
-color=#ffffff
-interval=3600
+command=[[ $(pacman -Qu | wc -l) -eq 0 ]] && echo -e "No updates" || pacman -Qu | wc -l
+color=#e909ce
+signal=12
+
+[Misc]
+full_text=ᗣᗣ:
+color=#CCFF99
+signal=12
 
 ````
 
