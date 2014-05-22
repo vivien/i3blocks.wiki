@@ -168,6 +168,9 @@ command=mpc current
 color=#00FF00
 interval=20
 
+[NCMPCPP]
+command=ncmpcpp --now-playing | awk '{$1=""; print}'
+interval=20
 ````
 
 #External IP
