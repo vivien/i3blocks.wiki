@@ -236,7 +236,6 @@ signal=12
 [Misc]
 full_text=ᗣᗣ:
 color=#CCFF99
-signal=12
 
 ````
 
