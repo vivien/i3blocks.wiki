@@ -156,7 +156,8 @@ interval=10
 #MPD/mpc
 
 Now Playing for MPD/mpc
- 
+
+Need's work, for now # commenting when MPD not playing is all i got.
  ```` ini
 
 [MPD label]
