@@ -190,3 +190,14 @@ interval=6000
 separator=false
 
 ````
+
+# Battery
+
+Display current battery status
+```` ini 
+
+[BATTERY]
+command=acpi -b | awk '{ split($5,a,":"); print substr($3,0,2), $4, "["a[1]":"a[2]"]" }' | tr -d ','
+interval=30
+
+````
