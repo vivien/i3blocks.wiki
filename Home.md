@@ -193,11 +193,25 @@ separator=false
 
 # Battery
 
-Display current battery status
+Display current battery status (you need `acpi` package)
+
 ```` ini 
 
 [BATTERY]
 command=acpi -b | awk '{ split($5,a,":"); print substr($3,0,2), $4, "["a[1]":"a[2]"]" }' | tr -d ','
 interval=30
+
+````
+
+# Wireless status
+
+Display current Wireless Status (you need `iw` package)
+
+```` ini
+
+[wireless]
+command=if [[ $(iwgetid -r) == "" ]]; then echo -e "Wifi Down"; else iwgetid -r; fi
+color=#00FF00
+interval=60
 
 ````
