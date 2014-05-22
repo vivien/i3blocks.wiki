@@ -219,7 +219,7 @@ interval=60
 
 #Pacman Updates
 
-Check hourly List No. of Pacman Updates
+Check hourly, List No. of Pacman Updates
 
 ```` ini
 
