@@ -155,9 +155,8 @@ interval=10
 
 #MPD/mpc
 
-Now Playing for MPD/mpc
+Now Playing for MPD/mpc/ncmpcpp choose one of either [MPD] or [ncmpcpp]
 
-Need's work, for now # commenting when MPD not playing is all i got.
  ```` ini
 
 [MPD label]
@@ -166,10 +165,11 @@ separator=false
 
 [MPD]
 command=mpc current
+wait_command=mpc --wait current
 color=#00FF00
 interval=20
 
-[NCMPCPP]
+[ncmpcpp]
 command=ncmpcpp --now-playing | awk '{$1=""; print}'
 interval=20
 ````
