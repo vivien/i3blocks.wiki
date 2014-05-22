@@ -223,7 +223,7 @@ Check hourly, List No. of Pacman Updates
 
 ```` ini
 
-
+[pacman label]
 full_text=Pacman Upd:
 color=#CCFF99
 separator=false
