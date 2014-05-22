@@ -216,3 +216,21 @@ color=#00FF00
 interval=60
 
 ````
+
+#Pacman Updates
+
+Check hourly List No. of Pacman Updates
+
+```` ini
+
+
+full_text=Pacman Upd:
+color=#CCFF99
+separator=false
+
+[pacman]
+command=pacman -Qu | wc -l
+color=#ffffff
+interval=3600
+
+````
