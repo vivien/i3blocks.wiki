@@ -231,7 +231,7 @@ separator=false
 [pacman]
 command=[[ $(pacman -Qu | wc -l) -eq 0 ]] && echo -e "No updates" || pacman -Qu | wc -l
 color=#e909ce
-signal=12
+interval=3600
 
 [Misc]
 full_text=ᗣᗣ:
