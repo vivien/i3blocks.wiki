@@ -203,6 +203,7 @@ command=acpi -b | awk '{ split($5,a,":"); print substr($3,0,2), $4, "["a[1]":"a[
 interval=30
 
 ````
+by [Smlb](https://plus.google.com/101612597316138218460/posts)
 
 # Wireless status
 
@@ -216,7 +217,7 @@ color=#00FF00
 interval=60
 
 ````
-
+by [Smlb](https://plus.google.com/101612597316138218460/posts)
 
 # New email (Gmail)
 
@@ -226,8 +227,10 @@ With [this script](https://gist.github.com/smlb/7dca4b684ca52a2491d1), you can s
 
 [mail]
 command=echo -e "MAIL: $(sh ~/docs/.mail.sh)"
-interval=1000
+interval=100
 ````
+by [Smlb](https://plus.google.com/101612597316138218460/posts)
+
 # show startup time
 ![](http://s30.postimg.org/nef2d2c5t/2014_05_23_174638_496x27_scrot.png)
 ```` ini
