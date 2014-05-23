@@ -228,3 +228,11 @@ With [this script](https://gist.github.com/smlb/7dca4b684ca52a2491d1), you can s
 command=echo -e "MAIL: $(sh ~/docs/.mail.sh)"
 interval=1000
 ````
+# show startup time
+
+```` ini
+
+[boot]
+command=command=systemd-analyze
+color=#e97ac8
+````
