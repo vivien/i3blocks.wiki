@@ -236,7 +236,7 @@ interval=1000
 command=systemd-analyze
 color=#e97ac8
 ````
-by CirrusUK
+by [CirrusUK](https://plus.google.com/113913784152698409714/posts)
 
 
 #Weather Global
@@ -254,7 +254,7 @@ interval=1800
 color=#e97ac8
 separator=false
 ````
-by CirrusUK
+by [CirrusUK](https://plus.google.com/113913784152698409714/posts)
 
 
 
