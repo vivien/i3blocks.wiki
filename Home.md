@@ -236,3 +236,20 @@ interval=1000
 command=systemd-analyze
 color=#e97ac8
 ````
+#Weather Global
+```` ini
+[Weather]
+color=#00FF00
+full_text=☂ฺ ☀ฺ Weather ☂ฺ ☀ฺ
+separator=false
+
+[Weather]
+command=~/weather.sh "EUR|UK|UKXX0062|Glasgow"
+interval=1800
+color=#e97ac8
+separator=false
+````
+requires script!(https://gist.github.com/cirrusUK/fa9e6a7551e511331020)
+
+
+
