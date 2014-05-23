@@ -156,6 +156,7 @@ interval=10
 #MPD/mpc
 
 Now Playing for MPD/mpc/ncmpcpp choose one of either [MPD] or [ncmpcpp]
+Work in progress, need to comment these out when MPD is not playing.
 
  ```` ini
 
@@ -165,7 +166,6 @@ separator=false
 
 [MPD]
 command=mpc current
-wait_command=mpc --wait current
 color=#00FF00
 interval=20
 
