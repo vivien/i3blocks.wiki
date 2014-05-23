@@ -229,7 +229,7 @@ command=echo -e "MAIL: $(sh ~/docs/.mail.sh)"
 interval=1000
 ````
 # show startup time
-
+![](http://s30.postimg.org/nef2d2c5t/2014_05_23_174638_496x27_scrot.png)
 ```` ini
 
 [boot]
