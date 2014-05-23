@@ -233,6 +233,6 @@ interval=1000
 ```` ini
 
 [boot]
-command=command=systemd-analyze
+command=systemd-analyze
 color=#e97ac8
 ````
