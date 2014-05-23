@@ -237,6 +237,7 @@ command=systemd-analyze
 color=#e97ac8
 ````
 #Weather Global
+![](http://s27.postimg.org/818puh943/2014_05_23_170626_225x52_scrot.png)
 ```` ini
 [Weather]
 color=#00FF00
@@ -249,7 +250,7 @@ interval=1800
 color=#e97ac8
 separator=false
 ````
-requires script!(https://gist.github.com/cirrusUK/fa9e6a7551e511331020)
+requires script https://gist.github.com/cirrusUK/fa9e6a7551e511331020
 
 
 
