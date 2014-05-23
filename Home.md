@@ -250,7 +250,7 @@ interval=1800
 color=#e97ac8
 separator=false
 ````
-requires script https://gist.github.com/cirrusUK/fa9e6a7551e511331020
+requires [weather.sh](https://gist.github.com/cirrusUK/fa9e6a7551e511331020)
 
 
 
