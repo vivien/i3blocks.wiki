@@ -217,33 +217,13 @@ interval=60
 
 ````
 
-#Pacman Updates
-
-Check hourly, List No. of Pacman Updates
-
-```` ini
-
-[pacman label]
-full_text=Pacman ᗧ ....ᗣ
-color=#CCFF99
-separator=false
-
-[pacman]
-command=[[ $(pacman -Qu | wc -l) -eq 0 ]] && echo -e "No updates" || pacman -Qu | wc -l
-color=#e909ce
-interval=3600
-
-[Misc]
-full_text=ᗣᗣ:
-color=#CCFF99
-
-````
 
 # New email (Gmail)
 
 With [this script](https://gist.github.com/smlb/7dca4b684ca52a2491d1), you can see how many new mail are avaible in Gmail
 
 ```` ini
+
 [mail]
 command=echo -e "MAIL: $(sh ~/docs/.mail.sh)"
 interval=1000
