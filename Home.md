@@ -240,7 +240,7 @@ color=#e97ac8
 ![](http://s27.postimg.org/818puh943/2014_05_23_170626_225x52_scrot.png)  
 requires [weather.sh](https://gist.github.com/cirrusUK/fa9e6a7551e511331020)
 ```` ini
-[Weather]
+[Weather label]
 color=#00FF00
 full_text=☂ฺ ☀ฺ Weather ☂ฺ ☀ฺ
 separator=false
