@@ -212,7 +212,7 @@ Display current Wireless Status (you need `iw` package)
 ```` ini
 
 [wireless]
-command=if [[ $(iwgetid -r) == "" ]]; then echo -e "Wifi Down"; else iwgetid -r; fi
+command=[[ $(iwgetid -r) == "" ]] && echo "WifiDown" || iwgetid -r
 color=#00FF00
 interval=60
 
