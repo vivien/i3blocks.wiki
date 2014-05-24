@@ -236,7 +236,7 @@ by [Smlb](https://plus.google.com/101612597316138218460/posts)
 ```` ini
 
 [boot]
-command=systemd-analyze
+command=echo -e "STARTUP: $(systemd-analyze | awk '{print $NF}')"
 color=#e97ac8
 ````
 by [CirrusUK](https://plus.google.com/113913784152698409714/posts)
