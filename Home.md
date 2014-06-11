@@ -259,6 +259,12 @@ separator=false
 ````
 by [CirrusUK](https://plus.google.com/113913784152698409714/posts)
 
+# Is SSH running?
 
-
+````ini
+[sshd]
+command=[[ $(pidof sshd > /dev/null) ]] && echo SSH-UP || echo SSH-DOWN
+interval=300
+````
+by [Smlb](https://plus.google.com/101612597316138218460/posts)
 
