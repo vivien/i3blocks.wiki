@@ -268,3 +268,12 @@ interval=300
 ````
 by [Smlb](https://plus.google.com/101612597316138218460/posts)
 
+# Watch bitcoin
+
+For example, in euro :
+
+````ini
+[btc]
+command=echo "BTC: $(curl -s 'https://blockchain.info/ticker'|jq '.["EUR"]["15m"]' || echo '…') €"
+interval=600
+````
