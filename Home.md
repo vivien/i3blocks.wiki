@@ -277,3 +277,14 @@ For example, in euro :
 command=echo "BTC: $(curl -s 'https://blockchain.info/ticker'|jq '.["EUR"]["15m"]' || echo '…') €"
 interval=600
 ````
+
+#xmms2
+![](http://s18.postimg.org/gcbjavznd/2014_08_19_183207_42x46_scrot.png)
+```` ini
+[xmms2]
+command=exec xmms2 current
+color=#00FF00
+separator=false
+interval=20
+````
+by [CirrusUK](https://plus.google.com/113913784152698409714/posts)
