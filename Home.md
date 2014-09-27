@@ -87,9 +87,9 @@ Bindings:
 
 This volume block is great to use with the following i3 bindings:
 
-    bindsym XF86AudioLowerVolume exec amixer -q set Master 2dB- unmute && killall -USR1 i3blocks
-    bindsym XF86AudioMute        exec amixer -q set Master toggle && killall -USR1 i3blocks
-    bindsym XF86AudioRaiseVolume exec amixer -q set Master 2dB+ unmute && killall -USR1 i3blocks
+    bindsym XF86AudioLowerVolume exec amixer -q set Master 2dB- unmute && pkill -RTMIN+10 i3blocks
+    bindsym XF86AudioMute        exec amixer -q set Master toggle && pkill -RTMIN+10 i3blocks
+    bindsym XF86AudioRaiseVolume exec amixer -q set Master 2dB+ unmute && pkill -RTMIN+10 i3blocks
 
 c.f. https://faq.i3wm.org/question/125/how-to-change-the-systems-volume/
 
