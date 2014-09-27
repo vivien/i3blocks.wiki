@@ -4,3 +4,278 @@ There are several source of documentation for blocklets:
 * The contributed [config](https://github.com/vivien/i3blocks/blob/master/contrib/config) and [scripts](https://github.com/vivien/i3blocks/tree/master/contrib)
 * This wiki page, for screenshots and more!
 
+# Focused window
+
+![](http://i.imgur.com/1d4Zkhp.png)
+
+```` ini
+[focused window]
+command=xprop -id $(xdotool getactivewindow) | grep 'WM_NAME(STRING)' | cut -d'"' -f2
+interval=3
+color=#A6D1FA
+````
+
+# Custom separator
+
+You can add a static block with the character of your choice to fake a separator.
+It the example below, we use the "\xe3\x80\x89" UTF-8 char:
+
+![](http://i.imgur.com/6MqADK7.png)
+
+The conf is a slightly modified default config:
+https://gist.github.com/vivien/9340347
+
+# Notification
+
+[dunst](https://github.com/knopwob/dunst) is a notification daemon which allows to call a script for a given (or all) notification. Thus, it is easy to integration dunst with i3blocks:
+
+![](http://i.imgur.com/W4P7iL5.png)
+
+The script called by dunst and i3blocks is there: https://gist.github.com/vivien/9516784
+
+Put this rule at the end of your ~/.config/dunst/dunstrc:
+
+```` ini
+[i3blocks]
+    summary = "*"
+    script = FULL_PATH_OF_THE_SCRIPT
+````
+
+Add this block in your ~/.i3blocks.conf:
+
+```` ini
+[dunst]
+command=THE_SCRIPT
+signal=12
+````
+
+# Weather (Canada)
+
+Weather, updated every 30 minutes:
+
+![](http://i.imgur.com/oSwAI0O.png)
+
+```` ini
+[weather]
+interval=1800
+command=GIST_BELOW
+````
+
+Script: https://gist.github.com/vivien/9535576
+
+*By [@jbonjean](https://github.com/jbonjean)*
+
+# Volume
+
+~/.i3blocks.conf:
+
+```` ini
+[volume]
+command=/usr/libexec/i3blocks/volume
+signal=10
+````
+
+Script: https://raw.github.com/vivien/i3blocks/master/scripts/volume
+
+Note: We should increase the volume if BLOCK_BUTTON=1 and decrease it if BLOCK_BUTTON=3.
+
+Bindings:
+
+This volume block is great to use with the following i3 bindings:
+
+    bindsym XF86AudioLowerVolume exec amixer -q set Master 2dB- unmute && pkill -RTMIN+10 i3blocks
+    bindsym XF86AudioMute        exec amixer -q set Master toggle && pkill -RTMIN+10 i3blocks
+    bindsym XF86AudioRaiseVolume exec amixer -q set Master 2dB+ unmute && pkill -RTMIN+10 i3blocks
+
+c.f. https://faq.i3wm.org/question/125/how-to-change-the-systems-volume/
+
+# Toggles timezones
+
+![](http://i.imgur.com/i1KFyeC.gif)
+
+The following block displays the date and time every 5 seconds.
+If you click on the block, it will toggle the timezone for 5 seconds then comes back to the first one.
+
+```` ini
+[timezone]
+command=curl https://gist.githubusercontent.com/vivien/9529717/raw/ba2e40caae8abc5fb903ffb9aeade7918513e570/timezone.rb | ruby
+interval=5
+````
+
+Note: you certainly prefer to download the script instead of curling it, and define your timezones:
+https://gist.github.com/vivien/9529717
+
+*An idea from CandyAngel (#i3 @ irc.twice-irc)*
+
+# reddit
+
+![](http://i.imgur.com/YHuSUzF.png)
+
+Note: I use [jshon](http://kmkeen.com/jshon/) here for easier JSON parsing.
+
+```` ini
+[reddit label]
+full_text=reddit:
+separator=false
+
+[reddit comment]
+command=echo "$(curl http://www.reddit.com/user/move_goat/about.json -s | jshon -e data -e comment_karma) (comment)"
+color=#00FF00
+interval=60
+separator=false
+
+[reddit link]
+command=echo "$(curl http://www.reddit.com/user/move_goat/about.json -s | jshon -e data -e link_karma) (link)"
+color=#F6FF00
+interval=60
+separator_block_width=15
+
+[time]
+command=date '+%D %T'
+interval=5
+````
+
+*An [idea](http://www.reddit.com/r/i3wm/comments/20nuui/i3bar_showing_current_reddit_karma/) from [move_goat](http://www.reddit.com/user/move_goat)*
+
+# Temperature
+
+Display a sensor temperature:
+
+![](http://i.imgur.com/3LfcsUu.png)
+
+```` ini
+[temp]
+label=CPU
+command=sensors coretemp-isa-0000 | awk '/Physical/ { print $4 }'
+interval=10
+````
+
+#MPD/mpc
+
+Now Playing for MPD/mpc/ncmpcpp choose one of either [MPD] or [ncmpcpp]  
+Work in progress, need to comment these out when MPD is not playing.
+
+ ```` ini
+[MPD]
+label=MPD
+command=mpc current
+color=#00FF00
+interval=20
+
+[ncmpcpp]
+command=ncmpcpp --now-playing | awk '{$1=""; print}'
+interval=20
+````
+
+#External IP
+
+Display External IP 
+
+```` ini
+[External IP]
+label=Ext-IP:
+command=curl ifconfig.me/host
+color=#00FF00
+interval=6000
+separator=false
+````
+
+# Battery
+
+Display current battery status (you need `acpi` package)
+
+```` ini 
+
+[BATTERY]
+command=acpi -b | awk '{ split($5,a,":"); print substr($3,0,2), $4, "["a[1]":"a[2]"]" }' | tr -d ','
+interval=30
+
+````
+by [Smlb](https://plus.google.com/101612597316138218460/posts)
+
+# Wireless status
+
+Display current Wireless Status (you need `iw` package)
+
+```` ini
+
+[wireless]
+command=[[ $(iwgetid -r) == "" ]] && echo "WifiDown" || iwgetid -r
+color=#00FF00
+interval=60
+
+````
+by [Smlb](https://plus.google.com/101612597316138218460/posts)
+
+# New email (Gmail)
+
+With [this script](https://gist.github.com/smlb/7dca4b684ca52a2491d1), you can see how many new mail are avaible in Gmail
+
+```` ini
+
+[mail]
+label=MAIL:
+command=sh ~/docs/.mail.sh
+interval=100
+````
+by [Smlb](https://plus.google.com/101612597316138218460/posts)
+
+# show startup time
+![](http://s30.postimg.org/nef2d2c5t/2014_05_23_174638_496x27_scrot.png)
+```` ini
+
+[boot]
+label=STARTUP:
+command=systemd-analyze | awk '{print $NF}'
+interval=once
+color=#e97ac8
+````
+by [CirrusUK](https://plus.google.com/113913784152698409714/posts)
+
+
+#Weather Global
+![](http://s27.postimg.org/818puh943/2014_05_23_170626_225x52_scrot.png)  
+requires [weather.sh](https://gist.github.com/cirrusUK/fa9e6a7551e511331020)
+```` ini
+[Weather label]
+color=#00FF00
+full_text=☂ฺ ☀ฺ Weather ☂ฺ ☀ฺ
+separator=false
+
+[Weather]
+command=~/weather.sh "EUR|UK|UKXX0062|Glasgow"
+interval=1800
+color=#e97ac8
+separator=false
+````
+by [CirrusUK](https://plus.google.com/113913784152698409714/posts)
+
+# Is SSH running?
+
+````ini
+[sshd]
+command=[[ $(pidof sshd > /dev/null) ]] && echo SSH-UP || echo SSH-DOWN
+interval=300
+````
+by [Smlb](https://plus.google.com/101612597316138218460/posts)
+
+# Watch bitcoin
+
+For example, in euro :
+
+````ini
+[btc]
+command=echo "BTC: $(curl -s 'https://blockchain.info/ticker'|jq '.["EUR"]["15m"]' || echo '…') €"
+interval=600
+````
+
+#xmms2
+![](http://s18.postimg.org/gcbjavznd/2014_08_19_183207_42x46_scrot.png)
+```` ini
+[xmms2]
+command=exec xmms2 current
+color=#00FF00
+separator=false
+interval=20
+````
+by [CirrusUK](https://plus.google.com/113913784152698409714/posts)
