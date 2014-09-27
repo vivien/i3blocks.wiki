@@ -149,7 +149,8 @@ Display a sensor temperature:
 
 ```` ini
 [temp]
-command=echo "CPU $(sensors coretemp-isa-0000 | awk '/Physical/ { print $4 }')"
+label=CPU
+command=sensors coretemp-isa-0000 | awk '/Physical/ { print $4 }'
 interval=10
 ````
 
@@ -159,12 +160,8 @@ Now Playing for MPD/mpc/ncmpcpp choose one of either [MPD] or [ncmpcpp]
 Work in progress, need to comment these out when MPD is not playing.
 
  ```` ini
-
-[MPD label]
-full_text=MPD:
-separator=false
-
 [MPD]
+label=MPD
 command=mpc current
 color=#00FF00
 interval=20
@@ -179,17 +176,12 @@ interval=20
 Display External IP 
 
 ```` ini
-
-[Ext:IP label]
-full_text=Ext-IP:
-separator=false
-
 [External IP]
+label=Ext-IP:
 command=curl ifconfig.me/host
 color=#00FF00
 interval=6000
 separator=false
-
 ````
 
 # Battery
@@ -226,7 +218,8 @@ With [this script](https://gist.github.com/smlb/7dca4b684ca52a2491d1), you can s
 ```` ini
 
 [mail]
-command=echo -e "MAIL: $(sh ~/docs/.mail.sh)"
+label=MAIL:
+command=sh ~/docs/.mail.sh
 interval=100
 ````
 by [Smlb](https://plus.google.com/101612597316138218460/posts)
@@ -236,7 +229,8 @@ by [Smlb](https://plus.google.com/101612597316138218460/posts)
 ```` ini
 
 [boot]
-command=echo -e "STARTUP: $(systemd-analyze | awk '{print $NF}')"
+label=STARTUP:
+command=systemd-analyze | awk '{print $NF}'
 color=#e97ac8
 ````
 by [CirrusUK](https://plus.google.com/113913784152698409714/posts)
