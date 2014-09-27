@@ -231,6 +231,7 @@ by [Smlb](https://plus.google.com/101612597316138218460/posts)
 [boot]
 label=STARTUP:
 command=systemd-analyze | awk '{print $NF}'
+interval=once
 color=#e97ac8
 ````
 by [CirrusUK](https://plus.google.com/113913784152698409714/posts)
