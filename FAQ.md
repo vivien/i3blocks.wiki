@@ -1,6 +1,6 @@
 ## What is a blocklet?
 
-A blocklet is the configuration of a single block, part of the status line.
+A blocklet is the configuration of a single block, part of the status line. They are plenty [here](Blocklets).
 
 ## How can I simulate a button?
 
