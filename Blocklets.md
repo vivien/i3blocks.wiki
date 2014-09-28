@@ -4,7 +4,7 @@ There are several source of documentation for blocklets:
 * The contributed [config](https://github.com/vivien/i3blocks/blob/master/contrib/config) and [scripts](https://github.com/vivien/i3blocks/tree/master/contrib)
 * This wiki page, for screenshots and more!
 
-The criteria of acceptance for the scripts is described [here](https://github.com/vivien/i3blocks/issues/).
+The criteria of acceptance for the scripts is described [here](https://github.com/vivien/i3blocks/issues/36).
 
 # Focused window
 
