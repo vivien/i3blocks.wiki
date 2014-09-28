@@ -74,6 +74,7 @@ Script: https://gist.github.com/vivien/9535576
 ```` ini
 [volume]
 command=/usr/libexec/i3blocks/volume
+interval=once
 signal=10
 ````
 
