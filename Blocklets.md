@@ -6,6 +6,30 @@ There are several source of documentation for blocklets:
 
 The criteria of acceptance for the scripts is described [here](https://github.com/vivien/i3blocks/issues/36).
 
+# Bandwidth
+
+![](http://i.imgur.com/c5hsCwH.png)
+
+``` ini
+[download]
+command=~/bandwidth.sh rx eth0
+min_width=0000 kB/s
+align=right
+color=#00FF00
+interval=1 # IMPORTANT
+
+[upload]
+command=~/bandwidth.sh tx eth0
+min_width=0000 kB/s
+align=right
+color=#FF0000
+interval=1 # IMPORTANT
+
+```
+The interval must be 1 second or else the numbers will be wrong.
+
+Get the script here: [bandwidth.sh](https://gist.github.com/joehillen/ec8e613d4f20d94ae099)
+
 # Focused window
 
 ![](http://i.imgur.com/1d4Zkhp.png)
