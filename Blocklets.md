@@ -12,14 +12,14 @@ The criteria of acceptance for the scripts is described [here](https://github.co
 
 ``` ini
 [download]
-command=~/bandwidth.sh rx eth0
+command=~/bandwidth.sh rx
 min_width=0000 kB/s
 align=right
 color=#00FF00
 interval=1 # IMPORTANT
 
 [upload]
-command=~/bandwidth.sh tx eth0
+command=~/bandwidth.sh tx
 min_width=0000 kB/s
 align=right
 color=#FF0000
