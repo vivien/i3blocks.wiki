@@ -36,7 +36,7 @@ Get the script here: [bandwidth.sh](https://gist.github.com/joehillen/ec8e613d4f
 
 ```` ini
 [focused window]
-command=xprop -id $(xdotool getactivewindow) | grep 'WM_NAME(STRING)' | cut -d'"' -f2
+command=xdotool getactivewindow getwindowname
 interval=3
 color=#A6D1FA
 ````
