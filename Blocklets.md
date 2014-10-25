@@ -185,7 +185,7 @@ Work in progress, need to comment these out when MPD is not playing.
  ```` ini
 [MPD]
 label=MPD
-command=mpc current
+command=watch -n 30 mpc current
 color=#00FF00
 interval=20
 
