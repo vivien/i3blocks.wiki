@@ -14,7 +14,7 @@ This page aims to describe procedures to update i3blocks from a previous version
 
 # 1.1
 
-* The return code for urgency changed from 127 to 33 (ascii for `!`).
+* The return code for urgency changed from 127 to 33 (decimal for `!`).
 
 # 1.0
 
