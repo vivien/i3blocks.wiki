@@ -12,7 +12,7 @@ full_text=Click me!
 command=notify-send "Click at ($BLOCK_X,$BLOCK_Y) with $BLOCK_BUTTON"
 ````
 
-## How can I execute a block only on load?
+## How can I execute a blocklet only on load?
 
 With the special `once` value of `interval`.
 
@@ -21,3 +21,17 @@ With the special `once` value of `interval`.
 command=uname -nr
 interval=once
 ````
+
+## Can a blocklet update be event-based?
+
+Yes! there's 2 ways:
+- Executing the command when receiving a signal (e.g. see the [volume](https://github.com/vivien/i3blocks/wiki/Blocklets#volume) blocklet).
+- Automatically restarting a blocking command, like this:
+
+```` ini
+[last-bash-command]
+command=inotifywait -qq -e close_write ~/.bash_history; tail -1 ~/.bash_history
+interval=repeat
+````
+
+Note: for greedy processes, it is better to let i3 run a daemon from its config (with `exec` or `exec_always`) which feeds a cache file that i3blocks simply dumps.
