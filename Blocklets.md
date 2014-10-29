@@ -97,14 +97,12 @@ Script: https://gist.github.com/vivien/9535576
 
 ```` ini
 [volume]
-command=/usr/libexec/i3blocks/volume
+command=$SCRIPT_DIR/volume
 interval=once
 signal=10
 ````
 
 Script: https://raw.github.com/vivien/i3blocks/master/scripts/volume
-
-Note: We should increase the volume if BLOCK_BUTTON=1 and decrease it if BLOCK_BUTTON=3.
 
 Bindings:
 
