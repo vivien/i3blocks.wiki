@@ -2,4 +2,4 @@
 
 * [FAQ](FAQ)
 * [Blocklets](Blocklets)
-* [Migrations](Migrations)
+* [Migration Guide](Migration-Guide)
