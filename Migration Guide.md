@@ -1,8 +1,6 @@
-# Migration guide
-
 This page aims to describe procedures to update i3blocks from a previous version.
 
-## 1.3
+# 1.3
 
 * Now use real-time signals (from SIGRTMIN+1 to SIGRTMAX) instead of SIGUSR1 and SIGUSR2 (deprecated). This means that a block with `signal=12` must be signaled with `pkill -RTMIN+12 i3blocks`. You usually have 29 available. (see `bash -c 'kill -l'`)
 * Scripts can now block.
@@ -10,14 +8,14 @@ This page aims to describe procedures to update i3blocks from a previous version
 * i3blocks now looks for a config file in XDG dirs first.
 * One-shot scripts (like `hostname` or on load volume) now need an explicit `interval=once` property.
 
-## 1.2
+# 1.2
 
 * No need to check the presence of a `BLOCK_*` variable before its value, they are always defined to at least an empty string.
 
-## 1.1
+# 1.1
 
 * The return code for urgency changed from 127 to 33 (ascii for `!`).
 
-## 1.0
+# 1.0
 
 Initial release
