@@ -14,7 +14,7 @@ command=notify-send "Click at ($BLOCK_X,$BLOCK_Y) with $BLOCK_BUTTON"
 
 ## How can I execute a blocklet only on load?
 
-With the special `once` value of `interval`.
+With the special `once` interval.
 
 ```` ini
 [host]
@@ -26,7 +26,7 @@ interval=once
 
 Yes! there's 2 ways:
 - Executing the command when receiving a signal (e.g. see the [volume](https://github.com/vivien/i3blocks/wiki/Blocklets#volume) blocklet).
-- Automatically restarting a blocking command with the special *repeat* interval, like this:
+- Automatically restarting a blocking command with the special `repeat` interval, like this:
 
 ```` ini
 [last-bash-command]
