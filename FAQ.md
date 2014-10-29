@@ -26,7 +26,7 @@ interval=once
 
 Yes! there's 2 ways:
 - Executing the command when receiving a signal (e.g. see the [volume](https://github.com/vivien/i3blocks/wiki/Blocklets#volume) blocklet).
-- Automatically restarting a blocking command, like this:
+- Automatically restarting a blocking command with the special *repeat* interval, like this:
 
 ```` ini
 [last-bash-command]
