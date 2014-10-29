@@ -35,3 +35,15 @@ interval=repeat
 ````
 
 Note: for greedy processes, it is better to let i3 run a daemon from its config (with `exec` or `exec_always`) which feeds a cache file that i3blocks simply dumps.
+
+## Can I use a time interval below 1 second?
+
+No, the time unit for interval is the second.
+
+Well, if you really need that precision, you can add the delay in your command as a workaround like so:
+
+```` ini
+[nanoseconds]
+command=sleep .5; date +%N
+interval=repeat
+````
