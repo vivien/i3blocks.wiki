@@ -75,9 +75,10 @@ command=THE_SCRIPT
 signal=12
 ````
 
-# Improved dunst notifications (Python 3)
+# Improved notifications (Python 3)
 
 As a useful expansion of the above script.
+
 [This script](http://sprunge.us/KUhA?py), written for python 3.4, allows a buffer of notifications to build up. Two sorting modes are currently available, oldest first and oldest most urgent first. Newest first and newest most urgent first are coming soon™. When more than one notification is queued, a number appears to show the total number of notifications. Left clicking discards the currently visible notification, right clicking discards all notifications.
 
 ![](http://i.imgur.com/lpcW39W.png)
