@@ -87,6 +87,8 @@ As a useful expansion of the above script.
 
 Follow all setup as with the blocklet above.
 
+Set instance to "URGENT_FIRST" for oldest most urgent first sorting and leave instance unset to use the default oldest first sorting.
+
 It is useful to put the dunst notifications out of the way and set all timeouts to 1 second. There currently exists an issue (or a feature) with dunst where scripts only get called when a notification physically gets drawn on the screen, not just when a notification actually gets received by dunst. This means that notifications can get "clogged up."
 
 Hopefully, [I](https://github.com/EliteTK) will soon find some time to attempt to either write a really simple replacement for dunst designed for passing on notification handling to another script in the same way that dunst does this, or I will find time to try to contribute to dunst and suggest some changes which will mean that dunst can be used to do the same job.
