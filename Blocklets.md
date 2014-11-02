@@ -79,7 +79,7 @@ signal=12
 
 As a useful expansion of the above script.
 
-[This script](http://sprunge.us/KUhA?py), written for python 3.4, allows a buffer of notifications to build up. Two sorting modes are currently available, oldest first and oldest most urgent first. Newest first and newest most urgent first are coming soon™. When more than one notification is queued, a number appears to show the total number of notifications. Left clicking discards the currently visible notification, right clicking discards all notifications.
+[This script](https://gist.github.com/EliteTK/5c314d9baf59d8b28806), written for python 3.4, allows a buffer of notifications to build up. Four sorting modes are currently available, oldest first, oldest most urgent first, newest first and newest most urgent first. When more than one notification is queued, a number appears to show the total number of notifications. Left clicking discards the currently visible notification, right clicking discards all notifications.
 
 ![](http://i.imgur.com/lpcW39W.png)
 ![](http://i.imgur.com/YR9qay8.png)
@@ -87,11 +87,15 @@ As a useful expansion of the above script.
 
 Follow all setup as with the blocklet above.
 
-Set instance to "URGENT_FIRST" for oldest most urgent first sorting and leave instance unset to use the default oldest first sorting.
+Setting the instance to different values will affect the sorting mode:
+ - `OLDEST` - Sort oldest notifications first. (Default if no instance provided.)
+ - `URGENT_OLDEST` - Sort by oldest most urgent notifications first.
+ - `NEWEST` - Sort newest notifications first.
+ - `URGENT_NEWEST` - Sort by newest most urgent notifications first.
 
 It is useful to put the dunst notifications out of the way and set all timeouts to 1 second. There currently exists an issue (or a feature) with dunst where scripts only get called when a notification physically gets drawn on the screen, not just when a notification actually gets received by dunst. This means that notifications can get "clogged up."
 
-Hopefully, [I](https://github.com/EliteTK) will soon find some time to attempt to either write a really simple replacement for dunst designed for passing on notification handling to another script in the same way that dunst does this, or I will find time to try to contribute to dunst and suggest some changes which will mean that dunst can be used to do the same job.
+I have written a prototype bare bones notification daemon in python specifically designed for the purpose of making this work without the need of dunst, more information will be coming soon.
 
 *By [EliteTK](https://github.com/EliteTK)*
 
