@@ -359,5 +359,6 @@ bindsym Ctrl+$mod+F4 exec --no-startup-id setxkbmap in -variant san-kagapa   # S
 
 One can find the list of all possible keyboard layouts and variants from ``/usr/share/X11/xkb/rules/xorg.lst``
 
+by [Satish](https://gitbub.com/bdsatish)
 
 
