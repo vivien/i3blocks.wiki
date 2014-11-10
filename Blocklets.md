@@ -328,3 +328,36 @@ separator=false
 interval=20
 ````
 by [CirrusUK](https://plus.google.com/113913784152698409714/posts)
+
+# Keyboard layout
+
+Shows the current keyboard layout (XKB)
+
+```ini
+label=
+command=keyboard.sh
+interval=5
+```
+
+where the file ``keyboard.sh`` consists of:
+
+```shell
+#! /bin/sh
+
+LAYOUT=$(setxkbmap -query | awk '/layout/{print $2}')
+VARIANT=$(setxkbmap -query | awk '/variant/{print $2}')
+
+echo "$LAYOUT:$VARIANT"
+```
+
+It is useful to have corresponding shortcuts in i3 config file. For example:
+
+```
+bindsym Ctrl+$mod+F1 exec --no-startup-id setxkbmap us -variant altgr-intl   # English, US International
+bindsym Ctrl+$mod+F4 exec --no-startup-id setxkbmap in -variant san-kagapa   # Sanskrit
+```
+
+One can find the list of all possible keyboard layouts and variants from ``/usr/share/X11/xkb/rules/xorg.lst``
+
+
+
