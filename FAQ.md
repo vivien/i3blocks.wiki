@@ -47,3 +47,7 @@ Well, if you really need that precision, you can add the delay in your command a
 command=sleep .5; date +%N
 interval=repeat
 ````
+
+## Can I change the block separator?
+
+No, separators are drawn by i3bar. But you can [fake a custom one](https://github.com/vivien/i3blocks/wiki/Blocklets#custom-separator).
