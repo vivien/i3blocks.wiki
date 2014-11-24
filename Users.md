@@ -1,4 +1,4 @@
-Share your status line and screenshot here!
+Share your status line(s) and screenshot(s) with us!
 
 # @kb100
 
