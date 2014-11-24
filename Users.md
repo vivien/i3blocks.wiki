@@ -1,4 +1,5 @@
 Share your status line(s) and screenshot(s) with us!
+Note: if there's no link, right click and "view image".
 
 # kb100
 
