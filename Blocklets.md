@@ -300,7 +300,7 @@ separator=false
 by [CirrusUK](https://plus.google.com/113913784152698409714/posts)
 
 # Weather (automatic location from geoip, displays icons from icon font)
-[](https://gist.github.com/marklee77/f48c5ad39020049596e9)
+[gist](https://gist.github.com/marklee77/f48c5ad39020049596e9)
 
 # Is SSH running?
 
