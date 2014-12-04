@@ -334,12 +334,13 @@ by [CirrusUK](https://plus.google.com/113913784152698409714/posts)
 
 # Keyboard layout
 
-Shows the current keyboard layout (XKB)
+Shows the current keyboard layout (XKB). Put the following in your i3blocks config:
 
 ```ini
 label=
 command=keyboard.sh
-interval=5
+interval=once
+signal=1
 ```
 
 where the file ``keyboard.sh`` consists of:
@@ -356,12 +357,12 @@ echo "$LAYOUT:$VARIANT"
 It is useful to have corresponding shortcuts in i3 config file. For example:
 
 ```
-bindsym Ctrl+$mod+F1 exec --no-startup-id setxkbmap us -variant altgr-intl   # English, US International
-bindsym Ctrl+$mod+F4 exec --no-startup-id setxkbmap in -variant san-kagapa   # Sanskrit
+bindsym Ctrl+$mod+F1 exec --no-startup-id setxkbmap us -variant basic && pkill -RTMIN+1 i3blocks # English, US Basic
+bindsym Ctrl+$mod+F2 exec --no-startup-id setxkbmap in -variant san-kagapa && pkill -RTMIN+1 i3blocks # # Sanskrit, India
 ```
+
+The ``+1`` in pkill command must be the same as the value of ``signal`` in i3blocks config.
 
 One can find the list of all possible keyboard layouts and variants from ``/usr/share/X11/xkb/rules/xorg.lst``
 
 by [Satish](https://gitbub.com/bdsatish)
-
-
