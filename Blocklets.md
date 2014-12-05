@@ -321,6 +321,18 @@ command=echo "BTC: $(curl -s 'https://blockchain.info/ticker'|jq '.["EUR"]["15m"
 interval=600
 ````
 
+# Currency
+Shows currency ratio:
+````ini
+[currency]
+label=$
+command=currency.sh USD EUR
+interval=once
+color=#ffffff
+````
+
+Requires [currency.sh](https://gist.github.com/veelenga/8831d198b6fecdfc9476) script
+
 #xmms2
 ![](http://s18.postimg.org/gcbjavznd/2014_08_19_183207_42x46_scrot.png)
 ```` ini
