@@ -51,3 +51,16 @@ interval=repeat
 ## Can I change the block separator?
 
 No, separators are drawn by i3bar. But you can [fake a custom one](https://github.com/vivien/i3blocks/wiki/Blocklets#custom-separator).
+
+## How can I align a block on the screen?
+
+Given that you have a single block in your i3blocks config, you can set its `min_width` to the width of resolution (see the `xrandr` command). e.g. display the current window title in the center of an 1366x768 screen:
+
+```` ini
+[window title]
+command=xdotool getactivewindow getwindowname
+interval=3
+color=#A6D1FA
+min_width=1366
+align=center
+````
