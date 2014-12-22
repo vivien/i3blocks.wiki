@@ -6,6 +6,31 @@ There are several source of documentation for blocklets:
 
 The criteria of acceptance for the scripts is described [here](https://github.com/vivien/i3blocks/issues/36).
 
+ToC:
+* [Bandwidth] (#bandwidth)
+* [Focused window] (#focused-window)
+* [Custom separator] (#custom-separator)
+* [Notification] (#notification)
+* [Improved notifications (Python 3)] (#improved-notifications-python-3)
+* [Weather (Canada)] (#weather-canada)
+* [Volume] (#volume)
+* [Toggles timezones] (#toggles-timezones)
+* [reddit] (#reddit)
+* [Temperature] (#temperature)
+* [MPD/mpc] (#mpdmpc)
+* [External IP] (#external-ip)
+* [Battery] (#battery)
+* [Wireless status] (#wireless-status)
+* [New email (Gmail)] (#new-email-gmail)
+* [show startup time] (#show-startup-time)
+* [Weather Global] (#weather-global)
+* [Weather (automatic location from geoip, displays icons from icon font)] (#weather-automatic-location-from-geoip-displays-icons-from-icon-font)
+* [Is SSH running?] (#is-ssh-running)
+* [Watch bitcoin] (#watch-bitcoin)
+* [Currency] (#currency)
+* [xmms2] (#xmms2)
+* [Keyboard layout] (#keyboard-layout)
+
 # Bandwidth
 
 ![](http://i.imgur.com/c5hsCwH.png)
