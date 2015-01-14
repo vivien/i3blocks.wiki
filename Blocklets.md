@@ -30,6 +30,7 @@ ToC:
 * [Currency] (#currency)
 * [xmms2] (#xmms2)
 * [Keyboard layout] (#keyboard-layout)
+* [ufw status] (#ufw-status)
 
 # Bandwidth
 
@@ -403,3 +404,18 @@ The ``+1`` in pkill command must be the same as the value of ``signal`` in i3blo
 One can find the list of all possible keyboard layouts and variants from ``/usr/share/X11/xkb/rules/xorg.lst``
 
 by [Satish](https://gitbub.com/bdsatish)
+
+# ufw status
+
+Show current status of ufw - Toggle on or off. 
+
+```ini
+[firewall]
+command=~/bin/ufw_status.sh
+label=FW:
+align=right
+color=#80ff00
+interval=5
+```
+
+Requires ufw-monitor [script](https://github.com/RonnieMcC/ufw-monitor-script-for-i3blocks) - See script readme for ufw/gufw requirements.
