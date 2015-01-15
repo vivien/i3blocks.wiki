@@ -227,18 +227,13 @@ interval=10
 
 #MPD/mpc
 
-Now Playing for MPD/mpc/ncmpcpp choose one of either [MPD] or [ncmpcpp]  
-Work in progress, need to comment these out when MPD is not playing.
+Now Playing for MPD.
 
  ```` ini
 [MPD]
 label=MPD
-command=watch -n 30 mpc current
+command=mpc status | perl -ne "if (/\\[playing\\]/) {CORE::say '$(mpc current)'}"
 color=#00FF00
-interval=20
-
-[ncmpcpp]
-command=ncmpcpp --now-playing | awk '{$1=""; print}'
 interval=20
 ````
 
