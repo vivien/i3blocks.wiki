@@ -13,7 +13,6 @@ ToC:
 * [Notification] (#notification)
 * [Improved notifications (Python 3)] (#improved-notifications-python-3)
 * [Weather (Canada)] (#weather-canada)
-* [Volume] (#volume)
 * [Toggles timezones] (#toggles-timezones)
 * [reddit] (#reddit)
 * [Temperature] (#temperature)
@@ -140,29 +139,6 @@ command=GIST_BELOW
 Script: https://gist.github.com/vivien/9535576
 
 *By [@jbonjean](https://github.com/jbonjean)*
-
-# Volume
-
-~/.i3blocks.conf:
-
-```` ini
-[volume]
-command=$SCRIPT_DIR/volume
-interval=once
-signal=10
-````
-
-Script: https://raw.github.com/vivien/i3blocks/master/scripts/volume
-
-Bindings:
-
-This volume block is great to use with the following i3 bindings:
-
-    bindsym XF86AudioLowerVolume exec amixer -q set Master 2dB- unmute && pkill -RTMIN+10 i3blocks
-    bindsym XF86AudioMute        exec amixer -q set Master toggle && pkill -RTMIN+10 i3blocks
-    bindsym XF86AudioRaiseVolume exec amixer -q set Master 2dB+ unmute && pkill -RTMIN+10 i3blocks
-
-c.f. https://faq.i3wm.org/question/125/how-to-change-the-systems-volume/
 
 # Toggles timezones
 
