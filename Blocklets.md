@@ -400,13 +400,14 @@ It works almost entirely like the normal volume blocklet, except that it uses `p
 
 ```ini
 [volume]
-label=♪
+label=VOL
+#label=♪
 instance=130/5
 command=/full/path/to/script/here
 interval=once
 ```
 
-The only obvious difference is the instance, the format for this is max-volume/step. By default 100/5 is assumed, take note that values over 100 are allowed. In fact, I use 130/5.
+The only obvious difference is the instance, the format for this is max-volume/step. By default 100/5 is assumed, take note that values over 100 are allowed.
 
 The current default sink is used for the volume control.
 
