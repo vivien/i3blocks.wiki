@@ -30,6 +30,7 @@ ToC:
 * [xmms2] (#xmms2)
 * [Keyboard layout] (#keyboard-layout)
 * [ufw status] (#ufw-status)
+* [Volume for Pulseaudio (ponymix)] (#volume-for-pulseaudio-ponymix)
 
 # Bandwidth
 
@@ -390,3 +391,23 @@ interval=5
 ```
 
 Requires ufw-monitor [script](https://github.com/RonnieMcC/ufw-monitor-script-for-i3blocks) - See script readme for ufw/gufw requirements.
+
+# Volume for Pulseaudio (ponymix)
+
+After being disapointed with the original volume script and blocklet and how I often still simply kept resorting to pavucontrol / ponymix when I wanted to control my volume, I decided that I should rewrite it to be pulseaudio specific. So [here](https://gist.github.com/EliteTK/36d061fa24372fb70312) it is.
+
+It works almost entirely like the normal volume blocklet, except that it uses `ponymix` and has an added feature of being able to control what max volume you want to be able to set your volume to.
+
+```ini
+[volume]
+label=♪
+instance=130/5
+command=/full/path/to/script/here
+interval=once
+```
+
+The only obvious difference is the instance, the format for this is max-volume/step. By default 100/5 is assumed, take note that values over 100 are allowed. In fact, I use 130/5.
+
+The current default sink is used for the volume control.
+
+*By [EliteTK](https://github.com/EliteTK)*
