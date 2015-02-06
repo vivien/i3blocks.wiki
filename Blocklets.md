@@ -423,7 +423,7 @@ All that is required is that you have dunst notifications enabled as mentioned a
 ```` ini
 [tmux dunst notifications]
   
-command=set -g status-right "#[fg=colour255]#[bg=colour0]#(cat  ~/.cache/i3blocks/notification  | grep BODY |cut -c 6-)#[default] #[fg=colour143]#H#[default]"
+set -g status-right "#[fg=colour255]#[bg=colour0]#(cat  ~/.cache/i3blocks/notification  | grep BODY |cut -c 6-)#[default] #[fg=colour143]#H#[default]"
 
 
 ````
