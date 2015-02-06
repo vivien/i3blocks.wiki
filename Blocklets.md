@@ -416,10 +416,11 @@ The current default sink is used for the volume control.
 #tmux dunst notifications (Not a Blocklet)
 
 This is not a blocklet, just a simple way to have dunst notifications show in the tmux status bar by using i3blocks and dunst (see above)
+All that is required is that you have dunst notifications enabled as mentioned above, this works in any linux DE/WM provided i3blocks is installed and configured to show dunst notifications, simply add this one line to your ~/.tmux.conf
 ![](http://s21.postimg.org/ebx5ztpmv/2015_02_06_225221_266x72_scrot.png)
 ```` ini
 [tmux dunst notifications]
-  All that is required is that you have dunst notifications enabled as mentioned above, this works in any linux DE/WM provided i3blocks is installed and configured to show dunst notifications, simply add this one line to your ~/.tmux.conf
+  
 command=set -g status-right "#[fg=colour255]#[bg=colour0]#(cat  /home/cirrus/.cache/i3blocks/notification  | grep BODY | cut -c 6-)#[default] #[fg=colour143]#H#[default]"
 
 
