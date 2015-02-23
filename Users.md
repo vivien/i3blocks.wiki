@@ -5,10 +5,12 @@ Note: if there's no link, right click and "view image".
 # kb100
 
 ![kb100](https://cloud.githubusercontent.com/assets/1966710/5152729/124c3d00-71c6-11e4-9330-e3a0cf4f6ab7.png)
+
 *By [kb100](https://github.com/kb100)*
 
 # Nycroth
 
 ![Nycroth](https://i.imgur.com/VxEHulT.png)
-Note: Not shown, MPD
-*By [Nycroth](https://gist.github.com/Nycroth/63cebd39d516262dc0eb)
+Not shown: MPD
+
+*By [Nycroth](https://gist.github.com/Nycroth/63cebd39d516262dc0eb)*
