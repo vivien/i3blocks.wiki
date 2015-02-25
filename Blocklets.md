@@ -209,7 +209,7 @@ Now Playing for MPD.
  ```` ini
 [MPD]
 label=MPD
-command=mpc status | perl -ne "if (/\\[playing\\]/) {CORE::say '$(mpc current)'}"
+command=mpc status | perl -ne 'if (/\[playing\]/) {CORE::say ("[",`mpc current|tr -d "\n"`,"]")}'
 color=#00FF00
 interval=20
 ````
