@@ -19,4 +19,4 @@ Not shown: MPD
 
 ![nim_](https://i.imgur.com/c6wYHCi.png)
 
-*By [nim_](https://github.com/nim-)
+*By [nim_](https://github.com/nim-)*
