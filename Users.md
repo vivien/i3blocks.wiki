@@ -19,4 +19,5 @@ Not shown: MPD
 
 ![nim_](https://i.imgur.com/c6wYHCi.png)
 Using i3-gaps with the i3blocks gaps branch.
+
 *By [nim_](https://github.com/nim-)*
