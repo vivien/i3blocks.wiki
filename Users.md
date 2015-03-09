@@ -14,3 +14,9 @@ Note: if there's no link, right click and "view image".
 Not shown: MPD
 
 *By [Nycroth](https://gist.github.com/Nycroth/63cebd39d516262dc0eb)*
+
+# nim_
+
+![nim_](https://i.imgur.com/c6wYHCi.png)
+
+*By [nim_](https://github.com/nim-)
