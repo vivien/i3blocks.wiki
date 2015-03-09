@@ -17,7 +17,7 @@ Not shown: MPD
 
 # nim_
 
-![nim_](http://i.imgur.com/lPDNdJq.gif)
+[![nim_](http://i.imgur.com/lPDNdJq.gif)](http://i.imgur.com/lPDNdJq.gif)
 Using i3-gaps with the i3blocks gaps branch.
 
 *By [nim_](https://github.com/nim-)*
