@@ -10,8 +10,24 @@ Note: if there's no link, right click and "view image".
 
 # Nycroth
 
-[![Nycroth](https://i.imgur.com/l5oDg18.png)](https://i.imgur.com/l5oDg18.png)
-Playing with the new pango markup of i3bar.
+[![Nycroth](https://i.imgur.com/GB6zvuN.png)](https://i.imgur.com/GB6zvuN.png)
+This shows everything I have for display. Makes use of Pango in i3bar and [Font Awesome](https://fortawesome.github.io/Font-Awesome/).
+* 0.Remote Service Availability - Green if service is working, red if not. Clicking it will use libnotify to tell what the status means (Eg. "[example.org] HTTP down!", or "[example.com] ICMP working.").
+* 1.Volume
+* 2.MPD - Only displays when playing.
+* 3.WiFi IP Address & Subnet
+* 4.WiFi Signal Quality - Will scale colour to quality. 
+* 5.Ethernet IP Address & Subnet
+* 6.Battery Status - Green + for charging, red - for discharging.
+* 7.Battery Remaining - Will scale colour to amount left when discharging.
+* 8.Battery Time Estimate
+* 9.Date & Time
+* a.Anniversary Today
+* b.Birthday Today
+* c.Event Reminder Activated
+* d.Unread Email
+* e.Unread Feeds
+* f.Unwatched YouTube Videos
 
 *By [Nycroth](https://github.com/Nycroth)*
 
