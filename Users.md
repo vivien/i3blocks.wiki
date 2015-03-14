@@ -37,3 +37,10 @@ This shows everything I have for display. Makes use of Pango in i3bar and [Font 
 Using i3-gaps with the i3blocks gaps branch.
 
 *By [nim_](https://github.com/nim-)*
+
+# zacorich
+
+![2015-03-14-174002_892x15_scrot](https://cloud.githubusercontent.com/assets/1131036/6652246/65f66b16-ca71-11e4-8c56-b0dd26fa56f1.png)
+
+Sound Volume > Memory(RAM, SWAP, HDD) > Network(Signal Force, Network Name, IP, Bandwidth) > CPU(Usage, Temperature) > Battery Level > Time(local, additional) > Current Keyboard Layout > Any Other Applications With Tray Icons (Skype for example)
+*By [Zacorich](https://github.com/zacorich)*
