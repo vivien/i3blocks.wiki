@@ -44,4 +44,5 @@ Using i3-gaps with the i3blocks gaps branch.
 ![2015-03-14-175221_899x20_scrot](https://cloud.githubusercontent.com/assets/1131036/6652302/287012b8-ca73-11e4-9f77-05ae8c3df977.png)
 
 Sound Volume > Memory(RAM, SWAP, HDD) > Network(Signal Force, Network Name, IP, Bandwidth) > CPU(Usage, Temperature) > Battery Level > Time(local, additional) > Current Keyboard Layout > Any Other Applications With Tray Icons (Skype for example)
+
 *By [Zacorich](https://github.com/zacorich)*
