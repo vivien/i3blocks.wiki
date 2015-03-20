@@ -62,7 +62,7 @@ Get the script here: [bandwidth.sh](https://gist.github.com/joehillen/ec8e613d4f
 
 ```` ini
 [focused window]
-command=xdotool getactivewindow getwindowname
+command=xdotool getactivewindow getwindowname 2>/dev/null || echo "None"
 interval=3
 color=#A6D1FA
 ````
