@@ -67,6 +67,13 @@ interval=3
 color=#A6D1FA
 ````
 
+or (using [xtitle](https://github.com/baskerville/xtitle))
+```` ini
+[focused window]
+command=xtitle -s
+interval=persist
+````
+
 # Custom separator
 
 You can add a static block with the character of your choice to fake a separator.
