@@ -439,6 +439,7 @@ by [CirrusUK](https://plus.google.com/113913784152698409714/posts)
 
 # i3lock on Click
 ```` ini
+[i3lock]
 full_text=i3lock
 color=#ffd700
 command=if [ $BLOCK_BUTTON == 1 ]; then i3lock -du -c 222222; fi
