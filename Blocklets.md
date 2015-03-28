@@ -31,6 +31,7 @@ ToC:
 * [Keyboard layout] (#keyboard-layout)
 * [ufw status] (#ufw-status)
 * [Volume for Pulseaudio (ponymix)] (#volume-for-pulseaudio-ponymix)
+* [i3lock on Click] (#i3lock-on-click)
 
 # Bandwidth
 
@@ -436,3 +437,10 @@ set -g status-right "#[fg=colour255]#[bg=colour0]#(cat  ~/.cache/i3blocks/notifi
 ````
 by [CirrusUK](https://plus.google.com/113913784152698409714/posts)
 
+# i3lock on Click
+```` ini
+full_text=i3lock
+color=#ffd700
+command=if [ $BLOCK_BUTTON == 1 ]; then i3lock -du -c 222222; fi
+interval=once
+````
