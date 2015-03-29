@@ -443,5 +443,4 @@ by [CirrusUK](https://plus.google.com/113913784152698409714/posts)
 full_text=i3lock
 color=#ffd700
 command=test $BLOCK_BUTTON -eq 1 && i3lock -du -c 222222
-interval=once
 ````
