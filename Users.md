@@ -48,5 +48,5 @@ Sound Volume > Memory(RAM, SWAP, HDD) > Network(Signal Force, Network Name, IP, 
 *By [Zacorich](https://github.com/zacorich)*
 
 # msx
-https://raw.githubusercontent.com/msx/screenshots/master/2015-04-05_4921_1600x900.png
+![msx](https://raw.githubusercontent.com/msx/screenshots/master/2015-04-05_4921_1600x900.png)
 _By [msx](https://github.com/msx)_
