@@ -32,6 +32,7 @@ ToC:
 * [ufw status] (#ufw-status)
 * [Volume for Pulseaudio (ponymix)] (#volume-for-pulseaudio-ponymix)
 * [i3lock on Click] (#i3lock-on-click)
+* [mic] (#mic)
 
 # Bandwidth
 
