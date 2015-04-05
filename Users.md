@@ -48,6 +48,6 @@ Sound Volume > Memory(RAM, SWAP, HDD) > Network(Signal Force, Network Name, IP, 
 *By [Zacorich](https://github.com/zacorich)*
 
 # msx
-[![msx](https://cloud.githubusercontent.com/assets/394089/6998916/98c9c04e-dbc7-11e4-97f7-78a117be392b.png)](https://cloud.githubusercontent.com/assets/394089/6998916/98c9c04e-dbc7-11e4-97f7-78a117be392b.png)
+[![msx](https://cloud.githubusercontent.com/assets/394089/6998942/2aa4a5d2-dbc9-11e4-9cf4-5f50e3e60170.png)](https://cloud.githubusercontent.com/assets/394089/6998942/2aa4a5d2-dbc9-11e4-9cf4-5f50e3e60170.png)
 
 _By [msx](https://github.com/msx)_
