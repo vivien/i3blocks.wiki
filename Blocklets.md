@@ -466,17 +466,17 @@ Eye candy: _Font Awesome_
 
 
 ## Code
-Relevant **~/.config/i3blocker/config** stuff:
+Relevant **~/.config/i3blocks/config** stuff:
 ```bash
 ...
-command=~/.config/i3blocks/blocks/$BLOCK_NAME
+command=~/.config/i3blocks/blocklets/$BLOCK_NAME
 [mic]
 color=#FFFFFF
 interval=5
 ...
 ```
 
-**~/.config/i3blocker/blocks/mic**:
+**~/.config/i3blocks/blocklets/mic**:
 ```bash
 #!/bin/bash
 # Copyright (C) 2015 Martín Cigorraga <archlinux.us: msx>
