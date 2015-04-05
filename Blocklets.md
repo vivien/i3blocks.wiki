@@ -547,3 +547,5 @@ exit 0;
 That's all for now, I hope **mic** will be useful for someone else.
 _Any ideas/critics on how to improve this circus is welcome (in fact I would love to know about them)_.
 Cheers!
+
+_by_ [msx](https://github.com/msx)
