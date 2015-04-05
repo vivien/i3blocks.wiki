@@ -46,3 +46,7 @@ Using i3-gaps with the i3blocks gaps branch.
 Sound Volume > Memory(RAM, SWAP, HDD) > Network(Signal Force, Network Name, IP, Bandwidth) > CPU(Usage, Temperature) > Battery Level > Time(local, additional) > Current Keyboard Layout > Any Other Applications With Tray Icons (Skype for example)
 
 *By [Zacorich](https://github.com/zacorich)*
+
+# msx
+https://raw.githubusercontent.com/msx/screenshots/master/2015-04-05_4921_1600x900.png
+_By [msx](https://github.com/msx)_
