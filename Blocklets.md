@@ -466,7 +466,6 @@ Eye candy: _Font Awesome_
 
 
 ## Code
-Now the most important part is done (that is showing some fancy screenshots), here comes the code.
 Relevant **~/.config/i3blocker/config** stuff:
 ```bash
 ...
