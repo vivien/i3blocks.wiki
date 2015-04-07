@@ -472,7 +472,7 @@ Relevant **~/.config/i3blocks/config** stuff:
 command=~/.config/i3blocks/blocklets/$BLOCK_NAME
 [mic]
 color=#FFFFFF
-interval=5
+interval=30
 ...
 ```
 
