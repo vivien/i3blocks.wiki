@@ -33,6 +33,7 @@ ToC:
 * [Volume for Pulseaudio (ponymix)] (#volume-for-pulseaudio-ponymix)
 * [i3lock on Click] (#i3lock-on-click)
 * [mic] (#mic)
+* [Youtube downloader] (#youtube-downloader)
 
 # Bandwidth
 
@@ -543,3 +544,11 @@ That's all for now, I hope **mic** will be useful for someone else.
 _Any ideas/critics on how to improve this circus is welcome (in fact I would love to know about them)_.
 
 _by [msx](https://github.com/msx)_
+
+# Youtube Downloader
+
+![Example downloading youtube video](https://cloud.githubusercontent.com/assets/1966710/7052700/d5022f94-ddf5-11e4-81f0-f9d934ad6a1d.gif)
+
+Setup instructions at the [youtubed project page](https://github.com/kb100/youtubed)
+
+_by [James Murphy](https://github.com/kb100/)_
