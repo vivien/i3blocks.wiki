@@ -527,7 +527,7 @@ esac
 ### Features
 * Avoids possibly mistakes when you are unaware the mic is open :+1: 
 * Lets you toggle MUTE state with a right-click.
-* The script reads mic's state every 5 seconds (default) so if you set the mic state using AlsaMixer or similar app the change will be reflected on next refresh.
+* The script reads mic's state every 30 seconds (default) so if you set the mic state using AlsaMixer or similar app the change will be reflected on next refresh.
 * I ship the script ready to use it with AlsaMixer and PulseAudio (default), you can toggle which backend you prefer by simply uncommenting the appropriate lines.
 * If you happen to sometimes be faraway as I am, you will probably choose to use the bigger alert. However as everything is in plain text you can customize anything to your liking.
 
