@@ -34,6 +34,7 @@ ToC:
 * [i3lock on Click] (#i3lock-on-click)
 * [mic] (#mic)
 * [Youtube downloader] (#youtube-downloader)
+* [TekSavvy Bandwidth Monitor] (#teksavvy-bandwidth-monitor)
 
 # Bandwidth
 
@@ -552,3 +553,11 @@ _by [msx](https://github.com/msx)_
 Setup instructions at the [youtubed project page](https://github.com/kb100/youtubed)
 
 _by [James Murphy](https://github.com/kb100/)_
+
+# TekSavvy Bandwidth Monitor
+
+If you do not know, TekSavvy has a customer API available with a portal account. Register for your portal account at https://myaccount.teksavvy.com/. Once you have one, create an API key `My Account > API Key Management`.
+
+The following code will display your current month's bandwidth used. It depends on jq, a tool that I would strongly suggest you have going forward. It's a JSON parser for the command line. If you find yourself using sed to parse JSON, slap yourself. Use the right tool for the right job.
+
+`curl -sLH "TekSavvy-APIKey: ### API KEY ###" "https://api.teksavvy.com/web/Usage/UsageSummaryRecords" | jq '.value[-1:][].OnPeakDownload'`
