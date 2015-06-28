@@ -556,8 +556,8 @@ _by [James Murphy](https://github.com/kb100/)_
 
 # TekSavvy Bandwidth Monitor
 
-If you do not know, TekSavvy has a customer API available with a portal account. Register for your portal account at https://myaccount.teksavvy.com/. Once you have one, create an API key `My Account > API Key Management`.
+If you did not know, TekSavvy has a customer API available with a portal account. Register for your portal account at https://myaccount.teksavvy.com/. Once you have one, create an API key `My Account > API Key Management`.
 
 The following code will display your current month's bandwidth used. It depends on jq, a tool that I would strongly suggest you have going forward. It's a JSON parser for the command line. If you find yourself using sed to parse JSON, slap yourself. Use the right tool for the right job.
 
-`echo "$(curl -sLH 'TekSavvy-APIKey: ### API KEY ###' 'https://api.teksavvy.com/web/Usage/UsageSummaryRecords' | jq '.value[-1:][].OnPeakDownload'`)/300GB"
+`echo "$(curl -sLH 'TekSavvy-APIKey: ### API KEY ###' 'https://api.teksavvy.com/web/Usage/UsageSummaryRecords' | jq '.value[-1:][].OnPeakDownload')/300GB"`
