@@ -560,4 +560,4 @@ If you do not know, TekSavvy has a customer API available with a portal account.
 
 The following code will display your current month's bandwidth used. It depends on jq, a tool that I would strongly suggest you have going forward. It's a JSON parser for the command line. If you find yourself using sed to parse JSON, slap yourself. Use the right tool for the right job.
 
-`curl -sLH "TekSavvy-APIKey: ### API KEY ###" "https://api.teksavvy.com/web/Usage/UsageSummaryRecords" | jq '.value[-1:][].OnPeakDownload'`
+`echo "$(curl -sLH 'TekSavvy-APIKey: ### API KEY ###' 'https://api.teksavvy.com/web/Usage/UsageSummaryRecords' | jq '.value[-1:][].OnPeakDownload'`)/300GB"
