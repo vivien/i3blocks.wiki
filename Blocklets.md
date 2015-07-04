@@ -7,6 +7,7 @@ There are several source of documentation for blocklets:
 The criteria of acceptance for the scripts is described [here](https://github.com/vivien/i3blocks/issues/36).
 
 ToC:
+* [Usb devices](#usb-devices)
 * [Bandwidth] (#bandwidth)
 * [Focused window] (#focused-window)
 * [Custom separator] (#custom-separator)
@@ -35,6 +36,21 @@ ToC:
 * [mic] (#mic)
 * [Youtube downloader] (#youtube-downloader)
 * [TekSavvy Bandwidth Monitor] (#teksavvy-bandwidth-monitor)
+
+# Usb devices
+
+![](https://raw.githubusercontent.com/kb100/i3blocks-usb/master/images/1.png)   
+                                                                                   
+![](https://raw.githubusercontent.com/kb100/i3blocks-usb/master/images/2.png)   
+                                                                                
+![](https://raw.githubusercontent.com/kb100/i3blocks-usb/master/images/3.png)   
+                                                                                
+![](https://raw.githubusercontent.com/kb100/i3blocks-usb/master/images/4.png)
+
+Setup instructions at the [i3blocks-usb project page](https://github.com/kb100/i3blocks-usb)
+
+_by [James Murphy](https://github.com/kb100/)_
+
 
 # Bandwidth
 
