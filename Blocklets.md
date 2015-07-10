@@ -470,6 +470,7 @@ color=#ffd700
 command=test $BLOCK_BUTTON -eq 1 && i3lock -du -c 222222
 ````
 
+Note that the -u flag disables typing feedback so it may look like i3lock is unresponsive even if it is not. You can remove this flag if you wish.
 
 # mic
 I use Skype, Linphone and Hangouts every day at work and I constantly forget to mute the damn mic whenever I'm on a call but not participating on it actively or just waiting for my turn to speak.
