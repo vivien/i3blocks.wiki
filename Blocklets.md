@@ -267,6 +267,12 @@ interval=30
 ````
 by [Smlb](https://plus.google.com/101612597316138218460/posts)
 
+Alternatively, you can use [i3blocks-battery](https://github.com/kb100/i3blocks-battery) 
+
+![](https://raw.githubusercontent.com/kb100/i3blocks-battery/master/images/1.png)
+
+by [kb100](https://github.com/kb100)
+
 # Wireless status
 
 Display current Wireless Status (you need `iw` package)
