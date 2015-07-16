@@ -36,6 +36,7 @@ ToC:
 * [mic] (#mic)
 * [Youtube downloader] (#youtube-downloader)
 * [TekSavvy Bandwidth Monitor] (#teksavvy-bandwidth-monitor)
+* [NetStatus] (#connected-disconnected)
 
 # Usb devices
 
@@ -584,3 +585,16 @@ If you did not know, TekSavvy has a customer API available with a portal account
 The following code will display your current month's bandwidth used. It depends on jq, a tool that I would strongly suggest you have going forward. It's a JSON parser for the command line. If you find yourself using sed to parse JSON, slap yourself. Use the right tool for the right job.
 
 `echo "$(curl -sLH 'TekSavvy-APIKey: ### API KEY ###' 'https://api.teksavvy.com/web/Usage/UsageSummaryRecords' | jq '.value[-1:][].OnPeakDownload')/300GB"`
+
+#NetStatus
+
+![](http://s4.postimg.org/79697xqk9/2015_07_16_212005_128x22_scrot.png)
+```` ini
+[NetStatus]
+command=ping -c 1 google.com &> /dev/null && echo -e "Internet: $tecreset Connected" || echo -e "Internet: $tecreset Disconnected"
+color=#00FF00
+interval=7200
+
+````
+
+by [CirrusUK](https://plus.google.com/113913784152698409714/posts)
