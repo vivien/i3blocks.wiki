@@ -4,7 +4,7 @@ A blocklet is the configuration of a single block, part of the status line. They
 
 ## How can I simulate a button?
 
-Just add a defaut text, a comand an no interval:
+Just add a default text, a command and no interval:
 
 ```` ini
 [clickme]
