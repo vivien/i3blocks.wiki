@@ -65,7 +65,7 @@ min_width=1366
 align=center
 ````
 
-## How can I give my scripts colors?
+## How can I give my blocks colors?
 
 If you want the whole line to be the same color, you just specify the color in your output:
 
