@@ -64,3 +64,22 @@ color=#A6D1FA
 min_width=1366
 align=center
 ````
+
+## How can I give my scripts colors?
+
+If you want the whole line to be the same color, you just specify the color in your output:
+
+````
+FULL_TEXT
+SHORT_TEXT
+COLOR
+````
+
+If you need more precise control over colors, you can use pango formatting, for example:
+
+```` ini
+[colors]
+command=echo "<span color='red'>roses</span> and <span color='#0000ff'>violets</span>"
+markup=pango
+interval=once
+````
