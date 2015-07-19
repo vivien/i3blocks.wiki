@@ -83,3 +83,16 @@ command=echo "<span color='red'>roses</span> and <span color='#0000ff'>violets</
 markup=pango
 interval=once
 ````
+
+## How can I put icons in my blocks?
+
+Use unicode characters. They will work as long as your font supports them. You may want to take a look at [FontAwesome](https://fortawesome.github.io/Font-Awesome/icons/), which can be found in debian's fonts-font-awesome package. Note that you may need to use pango formatting to specify a specific font with `font_desc`.
+
+```` ini
+[icons]
+command=echo "smile: \u263a, plug: \uf1e6, battery: <span font_desc='EmojiSymbols'>\U0001f50b</span>"
+markup=pango
+interval=once
+````
+
+Most fonts implement the smile, FontAwesome implements the plug, and the EmojiSymbols font implements the battery. You may see different icons depending on what your default font is, and whether or not you have installed FontAwesome or EmojiSymbols.
