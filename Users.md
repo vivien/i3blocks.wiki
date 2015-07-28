@@ -51,3 +51,9 @@ Sound Volume > Memory(RAM, SWAP, HDD) > Network(Signal Force, Network Name, IP, 
 [![msx](https://cloud.githubusercontent.com/assets/394089/6998942/2aa4a5d2-dbc9-11e4-9cf4-5f50e3e60170.png)](https://cloud.githubusercontent.com/assets/394089/6998942/2aa4a5d2-dbc9-11e4-9cf4-5f50e3e60170.png)
 
 _By [msx](https://github.com/msx)_
+
+# nixpower
+
+[![nixpower](https://raw.githubusercontent.com/Nixpower/i3blocks-config/master/ScreenshotOfCurrentLayout.png)](https://raw.githubusercontent.com/Nixpower/i3blocks-config/master/ScreenshotOfCurrentLayout.png)
+
+_By [nixpower](https://github.com/Nixpower)_
