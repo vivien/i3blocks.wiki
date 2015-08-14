@@ -14,8 +14,8 @@ This wiki is a resource to help you become familiar with running blocklets and
 writing your own. What is a blocklet? You should begin your journey by reading
 the project [[FAQ]].
 
-Not sure what is possible? Take a look at the many community contributed [[User
-Configs]]. Here you will find configs to pull from and screenshots to help
+Not sure what is possible? Take a look at the many community contributed [[User Configs]].
+Here you will find configs to pull from and screenshots to help
 inspire you.
 
 Find the core scripts that come with i3blocks are lacking? You have two
