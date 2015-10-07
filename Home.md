@@ -20,7 +20,7 @@ inspire you.
 
 Find the core scripts that come with i3blocks are lacking? You have two
 options. The first is to check out the i3blocks sister project,
-[i3blocks-contirb](https://github.com/vivien/i3blocks-contrib). This is a
+[i3blocks-contrib](https://github.com/vivien/i3blocks-contrib). This is a
 community curated repository of blocklets created by members of the i3blocks
 community. If you fancy writing your own, you should check out the wiki page on
 [[Writing Your Own Blocklet]].
