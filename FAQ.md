@@ -1,7 +1,8 @@
 ## What is a blocklet?
 
 A blocklet is the configuration of a single block, part of the status line.
-They are plenty [here](Blocklets).
+They are plenty [here](https://github.com/vivien/i3blocks/tree/master/scripts) and 
+[here](https://github.com/vivien/i3blocks-contrib).
 
 ## ERROR block_reap:239: [blocklet] bad exit code 126 or 127
 
