@@ -21,13 +21,16 @@ sure the file `command=` calls provides you execution permissions.
 
 ## How can I simulate a button?
 
-Just add a default text, a command and no interval:
+Yes,
 
 ```ini
-[clickme]
-full_text=Click me!
-command=notify-send "Click at ($BLOCK_X,$BLOCK_Y) with $BLOCK_BUTTON"
+[button]
+interval=once
+command=echo "Click me"; [[ -z "${BLOCK_BUTTON}" ]] || /path/to/script
 ```
+
+Also note that if `/path/to/script` is not going to terminate quickly, e.g. if it starts
+a gui program, it should be called as `i3-msg exec /path/to/script` in order to not freeze your bar.
 
 ## How can I execute a blocklet only on load?
 
