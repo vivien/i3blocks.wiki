@@ -21,8 +21,6 @@ sure the file `command=` calls provides you execution permissions.
 
 ## How can I simulate a button?
 
-Yes,
-
 ```ini
 [button]
 interval=once
