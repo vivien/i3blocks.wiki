@@ -1,6 +1,40 @@
 This is the definitive screenshots and configs resource. Love your setup? Share
 it with the community!
 
+# dikiaap
+
+[![dikiaap](http://dotshare.it/public/images/uploads/1398.png)](https://github.com/dikiaap/dotfiles)
+
+```ini
+command=/usr/libexec/i3blocks/$BLOCK_NAME
+separator_block_width=15
+color=#F3F4F5
+markup=none
+
+[volume]
+label=🔉
+instance=Master
+interval=1
+signal=10
+
+[ram]
+label=
+command=/usr/libexec/i3blocks/memory | grep -E -o '[0-9].[0-9]?G'
+interval=30
+
+[disk-home]
+label=
+command=df -h -P -l $HOME | awk '/\/.*/ { print $3; exit 0 }'
+interval=30
+
+[time]
+label=🕘
+command=date '+%a, %d %b %H:%M'
+interval=5
+```
+
+*By [dikiaap](https://github.com/dikiaap/dotfiles)*
+
 # kb100
 
 [![kb100](https://cloud.githubusercontent.com/assets/1966710/5152729/124c3d00-71c6-11e4-9330-e3a0cf4f6ab7.png)](https://cloud.githubusercontent.com/assets/1966710/5152729/124c3d00-71c6-11e4-9330-e3a0cf4f6ab7.png)
