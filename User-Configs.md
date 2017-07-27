@@ -35,6 +35,12 @@ interval=5
 
 *By [dikiaap](https://github.com/dikiaap/dotfiles)*
 
+# veganGaro
+
+[![vegangaro](https://raw.githubusercontent.com/vegangaro/dotfiles/master/Images/Terminalscreen/archi3tmuxvim.jpg)](https://github.com/vegangaro/dotfiles)
+
+*By [vegangaro](https://github.com/vegangaro/dotfiles)*
+
 # kb100
 
 [![kb100](https://cloud.githubusercontent.com/assets/1966710/5152729/124c3d00-71c6-11e4-9330-e3a0cf4f6ab7.png)](https://cloud.githubusercontent.com/assets/1966710/5152729/124c3d00-71c6-11e4-9330-e3a0cf4f6ab7.png)
