@@ -35,7 +35,7 @@ interval=5
 
 *By [dikiaap](https://github.com/dikiaap/dotfiles)*
 
-# vegangaro
+## graynito
 
 [![vegangaro](https://raw.githubusercontent.com/vegangaro/dotfiles/master/Images/Terminalscreen/archi3tmuxvim.jpg)](https://github.com/vegangaro/dotfiles)
 
