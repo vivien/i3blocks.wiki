@@ -74,14 +74,21 @@ interval=repeat
 
 ## Can I change the block separator?
 
-No, separators are drawn by i3bar. But you can fake a separator.
+Not in i3blocks it self, separators are drawn by i3bar.
+
+In the `bar{}` block in your i3 config add the following:
+```
+    separator_symbol "<your seperator>"
+```
+
+Alternatively, you can fake a separator.
 
 You can add a static block with the character of your choice to fake a
 separator. In the example below, we use the "\xe3\x80\x89" UTF-8 char:
 
 ![](http://i.imgur.com/6MqADK7.png)
 
-In you i3blocks config, at the very top, before any section add the following:
+In your i3blocks config, at the very top, before any section add the following:
 
 ```ini
 full_text=〉
