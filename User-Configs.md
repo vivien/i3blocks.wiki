@@ -102,7 +102,7 @@ color=#F3F4F5
 markup=none
 
 [volume]
-label=🔉
+label=
 instance=Master
 interval=1
 signal=10
@@ -118,7 +118,7 @@ command=df -h -P -l $HOME | awk '/\/.*/ { print $3; exit 0 }'
 interval=30
 
 [time]
-label=🕘
+label=
 command=date '+%a, %d %b %H:%M'
 interval=5
 ```
