@@ -146,4 +146,25 @@ Output: ![](https://i.imgur.com/3odUAJQ.png)
 
 This is the first nontrivial example. Here you have the general blocklet setup. First, you handle your inputs. This script uses the instance variable to pass an mdp password. If the instance variable is set, it will build the `-h` option to pass the password. Next, a filter is built. Here, the filter will pull the name of the playing song if it is playing or the work paused if mpd is paused. Finally, there is a mouse interactive output. This script will handle right clicks (3), scroll up (4), and scroll down (5).
 
+## Keyboard layout
+
+A trivial task, yet uses some features not covered here. Of course you can just poll Xkb for the current layout with some interval, but that just doesn't seem like a proper solution, it doesn't to me. Good thing is [xkb-switch](https://github.com/ierton/xkb-switch) can do this in a better way:
+
+```bash
+#!/bin/bash
+while true
+do
+        xkb-switch -p | awk '{print toupper($0)}' # print current layout, convert it to upper case
+        xkb-switch -w                             # wait for the layout to change, proceed when it does.
+done
+```
+
+This way the script never exits and does nothing until the layout changes, when the layout changes it prints out a new one. Tell i3blocks to not wait for it to exit before displaying the output:
+
+```ini
+[layout]
+interval=persist
+```
+You can even make this work without a bash script at all by just stating `command=xkb-switch -W`, but the output will be in lower case.
+
 ## Further examples welcomed.
