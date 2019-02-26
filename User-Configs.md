@@ -93,7 +93,7 @@ interval=1
 
 # dikiaap
 
-[![dikiaap](http://dotshare.it/public/images/uploads/1398.png)](https://github.com/dikiaap/dotfiles)
+[![dikiaap](https://files.dikiaap.id/img/dotfiles/i3.png)](https://github.com/dikiaap/dotfiles)
 
 ```ini
 color=#f3f4f5
