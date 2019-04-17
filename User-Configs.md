@@ -1,6 +1,11 @@
 This is the definitive screenshots and configs resource. Love your setup? Share
 it with the community!
 
+#unixbhaskar
+
+[![unixbhaskar](https://i.imgur.com/z8PA3Lv.png)](https://github.com/unixbhaskar/AdminScripts/tree/master/i3-scripts)
+
+
 # icemodding
 
 [![icemodding](http://dotshare.it/public/images/uploads/1537.png)](https://github.com/icemodding/i3)
